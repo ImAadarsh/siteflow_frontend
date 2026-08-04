@@ -25,12 +25,12 @@ import {
   MessagesSquare,
 } from "lucide-react";
 
-const OG_IMAGE = "https://makemyops.zaamaitech.com/makemyops-icon-1024.png";
+const OG_IMAGE = "https://makemyops.com/makemyops-icon-1024.png";
 const OG_ALT = "MakeMyOps workforce management platform for managing people, shifts and sites.";
 
 const HOME_TITLE = "MakeMyOps — UK Workforce Management for Shifts & Sites";
 const HOME_DESC = "Plan rotas, verify GPS attendance, run multi-site operations and prepare payroll-ready timesheets with MakeMyOps.";
-const HOME_URL = "https://makemyops.zaamaitech.com/";
+const HOME_URL = "https://makemyops.com/";
 
 export const Route = createFileRoute("/")({
   head: () => ({

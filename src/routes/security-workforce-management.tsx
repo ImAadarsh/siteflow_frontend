@@ -10,7 +10,7 @@ const title = "Security Workforce Management Software | MakeMyOps";
 const description =
   "Manage guards, client sites, shifts, patrols, GPS attendance, incidents and timesheets with MakeMyOps security workforce management software.";
 // Fallback social image — replace with a dedicated 1200x630 per-niche image when ready.
-const ogImage = "https://makemyops.zaamaitech.com/makemyops-icon-1024.png";
+const ogImage = "https://makemyops.com/makemyops-icon-1024.png";
 const ogImageAlt = "MakeMyOps workforce management platform for managing people, shifts and sites.";
 
 export const Route = createFileRoute("/security-workforce-management")({

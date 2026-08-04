@@ -6,7 +6,7 @@ const path = "/construction-workforce-management";
 const title = "Construction Workforce Management Software | MakeMyOps";
 const description =
   "Track construction labour, site attendance, worker hours, documents, incidents and timesheets across every project with MakeMyOps.";
-const ogImage = "https://makemyops.zaamaitech.com/makemyops-icon-1024.png";
+const ogImage = "https://makemyops.com/makemyops-icon-1024.png";
 const ogImageAlt = "MakeMyOps workforce management platform for managing people, shifts and sites.";
 
 export const Route = createFileRoute("/construction-workforce-management")({

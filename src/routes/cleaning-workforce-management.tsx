@@ -6,7 +6,7 @@ const path = "/cleaning-workforce-management";
 const title = "Cleaning Workforce Management Software | MakeMyOps";
 const description =
   "Manage cleaners, client sites, schedules, GPS attendance, task checklists, photo proof and timesheets with MakeMyOps.";
-const ogImage = "https://makemyops.zaamaitech.com/makemyops-icon-1024.png";
+const ogImage = "https://makemyops.com/makemyops-icon-1024.png";
 const ogImageAlt = "MakeMyOps workforce management platform for managing people, shifts and sites.";
 
 export const Route = createFileRoute("/cleaning-workforce-management")({

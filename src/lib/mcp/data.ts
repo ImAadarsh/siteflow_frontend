@@ -7,7 +7,7 @@ import {
 } from "@/components/makemyops/niche-content";
 import type { NicheContent } from "@/components/makemyops/NichePage";
 
-export const SITE_URL = "https://makemyops.zaamaitech.com";
+export const SITE_URL = "https://makemyops.com";
 export const CALENDAR_URL =
   "https://link.zaamaitech.com/widget/booking/GQwx3C7B0ETYHU3pTHMj";
 

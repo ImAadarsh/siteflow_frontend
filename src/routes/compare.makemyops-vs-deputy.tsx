@@ -4,11 +4,11 @@ import { Button } from "@/components/makemyops/ui";
 import { Check, X, MapPin, PhoneCall, ShieldCheck, PoundSterling, Users, ClipboardList } from "lucide-react";
 
 const path = "/compare/makemyops-vs-deputy";
-const canonical = `https://makemyops.zaamaitech.com${path}`;
+const canonical = `https://makemyops.com${path}`;
 const title = "MakeMyOps vs Deputy — UK Workforce Management Compared (2026)";
 const description =
   "MakeMyOps vs Deputy for UK multi-site operations: geofenced GPS check-ins, site-based scheduling, incident reporting and UK-based support compared side-by-side.";
-const ogImage = "https://makemyops.zaamaitech.com/makemyops-icon-1024.png";
+const ogImage = "https://makemyops.com/makemyops-icon-1024.png";
 
 const CALENDAR_URL =
   "https://link.zaamaitech.com/widget/booking/GQwx3C7B0ETYHU3pTHMj?backgroundColor=%23ffffff&primaryColor=%230F1C29FF&buttonText=Schedule+Meeting&showCalendarTitle=true&showCalendarDescription=true&showCalendarDetails=true&default=false";

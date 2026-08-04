@@ -110,14 +110,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
             {
               "@type": "Organization",
               name: "Zaam AI Tech Global Solutions",
-              url: "https://makemyops.zaamaitech.com/",
+              url: "https://makemyops.com/",
               email: "info@zaamaitech.com",
               telephone: "+44 7990 383874",
             },
             {
               "@type": "WebSite",
               name: "MakeMyOps",
-              url: "https://makemyops.zaamaitech.com/",
+              url: "https://makemyops.com/",
               publisher: { "@type": "Organization", name: "Zaam AI Tech Global Solutions" },
             },
           ],

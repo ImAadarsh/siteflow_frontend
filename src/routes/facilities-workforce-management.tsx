@@ -6,7 +6,7 @@ const path = "/facilities-workforce-management";
 const title = "Facilities Workforce Management Software | MakeMyOps";
 const description =
   "Manage facilities teams, client contracts, multiple service lines, shifts, attendance, incidents and reports with MakeMyOps.";
-const ogImage = "https://makemyops.zaamaitech.com/makemyops-icon-1024.png";
+const ogImage = "https://makemyops.com/makemyops-icon-1024.png";
 const ogImageAlt = "MakeMyOps workforce management platform for managing people, shifts and sites.";
 
 export const Route = createFileRoute("/facilities-workforce-management")({

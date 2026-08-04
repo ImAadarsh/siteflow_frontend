@@ -13,6 +13,10 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Self-host on Zaam VPS (Node + PM2), not Cloudflare Workers.
+  nitro: {
+    preset: "node-server",
+  },
   vite: {
     plugins: [mcpPlugin()],
   },

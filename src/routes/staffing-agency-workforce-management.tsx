@@ -6,7 +6,7 @@ const path = "/staffing-agency-workforce-management";
 const title = "Temporary Staffing Agency Software | MakeMyOps";
 const description =
   "Manage temporary workers, client shifts, availability, GPS attendance, documents and timesheets with MakeMyOps.";
-const ogImage = "https://makemyops.zaamaitech.com/makemyops-icon-1024.png";
+const ogImage = "https://makemyops.com/makemyops-icon-1024.png";
 const ogImageAlt = "MakeMyOps workforce management platform for managing people, shifts and sites.";
 
 export const Route = createFileRoute("/staffing-agency-workforce-management")({
