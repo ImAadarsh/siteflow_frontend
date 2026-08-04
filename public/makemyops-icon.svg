@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#06183A"/>
+      <stop offset="100%" stop-color="#0B2E66"/>
+    </linearGradient>
+    <linearGradient id="pin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#59D8FF"/>
+      <stop offset="100%" stop-color="#168BFF"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFD76A"/>
+      <stop offset="100%" stop-color="#F2B400"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="32" y="32" width="960" height="960" rx="220" fill="url(#bg)"/>
+
+  <!-- flow base -->
+  <path d="M258 726 C384 806 640 806 766 726" fill="none" stroke="#1DB7FF" stroke-width="40" stroke-linecap="round"/>
+  <path d="M318 766 C420 820 604 820 706 766" fill="none" stroke="#0D75E8" stroke-width="24" stroke-linecap="round" opacity=".95"/>
+
+  <!-- location pin -->
+  <path d="M512 168
+           C332 168 230 284 230 432
+           C230 626 430 768 512 842
+           C594 768 794 626 794 432
+           C794 284 692 168 512 168 Z"
+        fill="none" stroke="url(#pin)" stroke-width="54" stroke-linejoin="round"/>
+
+  <!-- people heads -->
+  <circle cx="512" cy="382" r="64" fill="#27B8FF"/>
+  <circle cx="394" cy="414" r="48" fill="#FFFFFF"/>
+  <circle cx="630" cy="414" r="48" fill="#FFFFFF"/>
+
+  <!-- people bodies -->
+  <path d="M430 542 C430 478 466 448 512 448 C558 448 594 478 594 542 L594 632 L430 632 Z" fill="#27B8FF"/>
+  <path d="M310 574 C310 512 342 482 394 482 C438 482 468 506 474 552 L474 628 L310 628 Z" fill="#FFFFFF"/>
+  <path d="M550 552 C556 506 586 482 630 482 C682 482 714 512 714 574 L714 628 L550 628 Z" fill="#FFFFFF"/>
+
+  <!-- gold approval/check stroke -->
+  <path d="M356 646 L474 742 L688 500" fill="none" stroke="url(#gold)" stroke-width="54" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

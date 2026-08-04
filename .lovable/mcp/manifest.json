@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "sdk_version": "0.24.0",
+  "path": "/mcp",
+  "auth": {
+    "type": "none"
+  },
+  "mcp": {
+    "server": {
+      "name": "makemyops-mcp",
+      "version": "0.1.0",
+      "title": "MakeMyOps"
+    },
+    "tools": [
+      {
+        "name": "list_industries",
+        "title": "List MakeMyOps industries",
+        "description": "List the industries MakeMyOps serves, with the URL and short headline for each dedicated landing page.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "get_industry_details",
+        "title": "Get MakeMyOps industry details",
+        "description": "Return the full landing-page content for one MakeMyOps industry: hero copy, problems, benefits, features, how-it-works steps, outcomes, and FAQs.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {
+            "slug": {
+              "type": "string",
+              "enum": [
+                "security",
+                "cleaning",
+                "facilities",
+                "construction",
+                "staffing"
+              ],
+              "description": "Industry slug. Use list_industries to discover valid values."
+            }
+          },
+          "required": [
+            "slug"
+          ]
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "get_contact_info",
+        "title": "Get MakeMyOps contact info",
+        "description": "Return MakeMyOps contact details: company, phone, email, address, website, and the demo booking calendar URL.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      },
+      {
+        "name": "book_demo_link",
+        "title": "Get MakeMyOps demo booking link",
+        "description": "Return the MakeMyOps demo booking calendar URL. Share this link so a prospect can pick a time.",
+        "annotations": {
+          "readOnlyHint": true,
+          "idempotentHint": true,
+          "openWorldHint": false
+        },
+        "inputSchema": {
+          "$schema": "http://json-schema.org/draft-07/schema#",
+          "type": "object",
+          "properties": {}
+        },
+        "outputSchema": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+# MakeMyOps
+
+> UK workforce management platform by Zaam AI Tech Global Solutions for managing people, shifts, GPS attendance, incidents and timesheets across multiple client sites.
+
+## Pages
+
+- [MakeMyOps home](/): Overview of the MakeMyOps workforce management platform.
+- [Book a demo](/makemyops-demo): Request a personalised walkthrough with the MakeMyOps team.
+
+## Industries
+
+- [Security workforce management](/security-workforce-management): Manage guards, patrols, sites and incidents.
+- [Cleaning workforce management](/cleaning-workforce-management): Manage cleaners, checklists, photo proof and schedules.
+- [Facilities workforce management](/facilities-workforce-management): Manage facilities teams across service lines.
+- [Construction workforce management](/construction-workforce-management): Track labour, hours and site attendance on every project.
+- [Staffing agency workforce management](/staffing-agency-workforce-management): Manage temporary workers, shifts and timesheets.
