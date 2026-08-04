@@ -37,14 +37,14 @@ remote() {
 
 ensure_traefik_proxy() {
   log "Ensuring Traefik routes https://${domain} → 127.0.0.1:${api_port}…"
-  # Quoted heredoc so Host(`…`) backticks are not expanded by the remote shell.
+  # Apex only until www DNS exists — bundling www NXDOMAIN blocks Let's Encrypt.
   remote "set -euo pipefail
 mkdir -p '${traefik_dir}/dynamic'
 cat > '${traefik_dir}/dynamic/makemyops-frontend.yml' <<'YAML'
 http:
   routers:
     makemyops-frontend:
-      rule: Host(\`${domain}\`) || Host(\`www.${domain}\`)
+      rule: Host(\`${domain}\`)
       entryPoints:
         - websecure
       tls:
@@ -52,7 +52,7 @@ http:
       service: makemyops-frontend
       priority: 10
     makemyops-frontend-http:
-      rule: Host(\`${domain}\`) || Host(\`www.${domain}\`)
+      rule: Host(\`${domain}\`)
       entryPoints:
         - web
       middlewares:

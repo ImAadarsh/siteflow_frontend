@@ -1,6 +1,9 @@
 /**
  * PM2 process for MakeMyOps marketing site (TanStack Start / Nitro node-server).
  * Prefer: pm2 start ecosystem.config.cjs
+ *
+ * TanStack Start requires Node >= 22 — use NVM Node 22 as interpreter so
+ * system Node 20 (lunar / my-gym) stays untouched.
  */
 const fs = require("fs");
 const path = require("path");
@@ -8,6 +11,9 @@ const path = require("path");
 const appDir = __dirname;
 const name = process.env.PROCESS_NAME || "makemyops-frontend";
 const port = String(process.env.PORT || "4005");
+const nvmNode =
+  process.env.NODE_BIN ||
+  "/root/.nvm/versions/node/v22.23.2/bin/node";
 
 function loadEnvFile(filePath) {
   if (!fs.existsSync(filePath)) return {};
@@ -41,6 +47,7 @@ module.exports = {
       name,
       cwd: appDir,
       script: path.join(appDir, ".output/server/index.mjs"),
+      interpreter: fs.existsSync(nvmNode) ? nvmNode : "node",
       instances: 1,
       exec_mode: "fork",
       autorestart: true,
