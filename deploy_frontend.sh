@@ -122,16 +122,24 @@ build_and_restart() {
   log "Building Nitro node-server and restarting PM2 (${process_name})…"
   remote "set -euo pipefail
 cd '${app_dir}'
+export NVM_DIR=\"\$HOME/.nvm\"
+# shellcheck disable=SC1091
+[ -s \"\$NVM_DIR/nvm.sh\" ] && . \"\$NVM_DIR/nvm.sh\"
+nvm use 22
+hash -r
 node -v
-npm ci
+npm -v
+# Lockfile may lag bun.lock; use install (not ci) for this Lovable/TanStack app.
+npm install
 npm run build
-test -f .output/server/index.mjs || { echo 'Missing .output/server/index.mjs after build' >&2; ls -la .output 2>/dev/null || true; exit 1; }
+test -f .output/server/index.mjs || { echo 'Missing .output/server/index.mjs after build' >&2; ls -la .output 2>/dev/null || true; find .output -maxdepth 3 -type f 2>/dev/null | head -40; exit 1; }
 mkdir -p logs
 
+NODE22=\$(command -v node)
 if pm2 describe '${process_name}' >/dev/null 2>&1; then
   pm2 delete '${process_name}' >/dev/null || true
 fi
-PORT='${api_port}' PROCESS_NAME='${process_name}' pm2 start ecosystem.config.cjs
+PORT='${api_port}' PROCESS_NAME='${process_name}' NODE_BIN=\"\$NODE22\" pm2 start ecosystem.config.cjs
 pm2 save
 "
 }
